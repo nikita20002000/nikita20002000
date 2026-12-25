@@ -1,4 +1,4 @@
-# Novikov Nikita - Lead Software Developer
+# Novikov Nikita - PO, MBA, Tech lead
 
 <div>
 
@@ -40,5 +40,5 @@
 
 
 <div align='center'>
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 </div>
